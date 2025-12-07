@@ -183,24 +183,9 @@ dotnet ef migrations add MigrationName --project Infrastructure --startup-projec
 dotnet ef database update --project Infrastructure --startup-project CleanArchitecture
 ```
 
-## 🤝 Contributing
-
-1. Fork the project
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
-## 👤 Author
-
-Your Name - [Your GitHub](https://github.com/yourusername)
-
 ## 🙏 Acknowledgments
 
 - Clean Architecture by Robert C. Martin
 - CQRS Pattern
 - MediatR Library
+
